@@ -10,7 +10,7 @@ gem "rails", "~> 8.0", ">= 8.0.1"
 gem "propshaft"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 6.6"
+gem "puma", "~> 7.2", ">= 7.2.1"
 
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
@@ -66,10 +66,9 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
-  gem "webdrivers"
 end
 
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0", ">= 5.0.4"
 gem "pundit", "~> 2.3", ">= 2.3.1"
 gem "progressbar", "~> 1.13"
 gem "factory_bot_rails", "~> 6.2"
