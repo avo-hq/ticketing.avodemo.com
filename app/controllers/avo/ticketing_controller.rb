@@ -3,7 +3,8 @@ class Avo::TicketingController < Avo::ResourcesController
 
   def index
     super
-    render :index_with_tutorial
+    # Avo already answered a search box request with a turbo stream.
+    render :index_with_tutorial unless performed?
   end
 
   def set_tutorial
