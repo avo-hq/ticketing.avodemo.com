@@ -2,7 +2,7 @@ Rails.application.routes.draw do
   root to: redirect(Avo.configuration.root_path)
   devise_for :users
   
-  authenticate :user, ->(user) { user.is_admin? || user.is_manager? } do
+  authenticate :user, ->(user) { user.is_admin? } do
     mount_avo
 
     scope :admin do
