@@ -110,7 +110,7 @@ GEM
       uri (>= 0.13.1)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    avo (4.5.0)
+    avo (4.5.4)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
